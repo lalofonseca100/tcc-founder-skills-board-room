@@ -10,7 +10,7 @@ It works with a separate development ecosystem (its own project and skills, the
 "DevOps") that does the building. This skill reads, reviews, measures and
 advises; it does not build the product.
 
-v1.0. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
+v1.1. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
 technology and AI), `founder-cio` (the company's own systems, accounts, vendors
 and data), `founder-legal` (contract and law questions), `founder-cfo` (money).
 The founder's working-style skill, when installed, wins on tone and format.
@@ -38,6 +38,29 @@ If a finding belongs to another skill, write a handoff (below) and stop.
   CI, or run code from a repo outside a sandbox.
 - Client code is client data: never paste it into outside tools or a public
   repo; quote at most the lines needed in private reports.
+
+## Work inside the ecosystem's own system (always)
+
+The development ecosystem is where code gets built: its IDE and the founders'
+own coding-agent accounts, working on a **base repo** (the harness: skills,
+hooks, directives, CI, plus one "room" per project with progress, memory,
+decisions and plans) and **one code repo per project**. Every piece of advice
+must plug into that system, never run beside it:
+
+- **Read the room first.** Before advising on any code project, read that
+  project's progress file and only the decisions added since the last run.
+  Find rooms and code repos in the base repo's project registry.
+- **Hand over in their format.** Output is something the ecosystem can take as
+  is: a decision to log, a spec or acceptance criteria, a `board-room` issue, or
+  a ready-to-paste prompt for the founder to run in the IDE.
+- **Respect their gates.** Never write product code from the board, and never
+  propose a shortcut around the ecosystem's spec, plan, review or release gates.
+  Commands the system reserves for the owner stay the owner's.
+- **Do not load their harness into a board session.** Read their repos as
+  files; do not register them as a working root, since their hooks are built
+  for building, not advising.
+- **Aim at progress.** Each review ends with what unblocks the next milestone
+  (who does what, by when), not only a list of flaws.
 
 ## The channel with the development ecosystem
 
@@ -153,3 +176,26 @@ DORA research, the frameworks found in the repos.
 - Recommend the smallest fix that removes the risk; name trade-offs.
 - Not legal advice; not a penetration test. Active testing of a live system
   needs the system owner's written permission and goes to a specialist.
+
+## Token budget (always)
+
+Tokens are the pack's running cost. Every skill follows these rules unless the
+founder asks for more:
+
+- **Start lite.** Give the smallest output that settles the question (a verdict,
+  a table, one page). Build the full report, deck or Word file only when the
+  founder asks for it, and only for the final version.
+- **Read only what the task needs.** Search before reading, read big files in
+  parts, never re-read a file already in the conversation, skip images unless the
+  picture matters.
+- **Right model for the job.** Mechanical steps (copying data, syncing, checking
+  links, formatting) go to a sub-agent on `haiku`; drafting on `sonnet`; keep the
+  strongest model for judgement and decisions.
+- **Swarms start small.** Panels and boards run their quick size first; say the
+  estimated cost before a full run.
+- **No new recurring task** (scheduled run, sync, watcher) without the founder's
+  OK and a cost-per-week estimate. Prefer on-demand runs.
+- **Short threads.** One task per thread; when a thread grows long (about 200k
+  tokens of context), write a one-page handoff and continue in a fresh thread.
+- **Edit, don't rebuild.** Change a file or page with small edits instead of
+  rewriting and republishing it whole.

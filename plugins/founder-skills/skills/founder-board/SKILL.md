@@ -93,6 +93,30 @@ Then say the vote in one line and suggest the next step: `/founder-competitors`
 to see who is already there, or `/founder-consumer` to put it in front of 100
 simulated buyers.
 
+## Adoption verdicts (should we adopt this tool, repo, method or vendor?)
+
+When the question is not a business idea but "should we use X", skip the three
+lenses and give a grounded point of view. Method adapted from `ce-pov` in
+EveryInc/compound-engineering-plugin (MIT).
+
+1. **Frame.** Write the question in one line and its type: adopt / migrate /
+   compare / is-this-our-problem. Name where it would live (which project, repo
+   or skill) and what we already have that does the same job.
+2. **Ground.** Read the primary source (repo files, license, privacy page,
+   changelog, pricing page) and our own files (memory, directives, inventory).
+   Look first for an earlier decision on the same thing; check whether we
+   already use it. Keep confirmed facts apart from claims nobody checked.
+3. **Verify.** If the facts the verdict depends on are missing, say so and give
+   a "not yet: need X" result, never a confident one.
+4. **Point of view.** Form the position before reading others' opinions (videos,
+   posts, vendor pitches); then test it against them as a skeptic.
+5. **Deliver lite.** Verdict in one line (adopt / pilot / adapt the idea only /
+   reject), where it goes, security risks (permissions, hooks, scripts, data it
+   reads), token or money cost, what we take as ideas without installing, and
+   sources. Nothing gets installed without the founder's OK.
+
+Tool-level adoption entries also go to `founder/cio/adoptions.md`.
+
 ## Where the pack goes next
 
 ```
@@ -185,3 +209,26 @@ clear yet. Ask for it in one sentence.
 Questions this lens asks: What is the one thing? What does the first five minutes
 with this feel like for the customer? What would you cut? Where is the experience
 handed between people or systems, and what goes wrong there?
+
+## Token budget (always)
+
+Tokens are the pack's running cost. Every skill follows these rules unless the
+founder asks for more:
+
+- **Start lite.** Give the smallest output that settles the question (a verdict,
+  a table, one page). Build the full report, deck or Word file only when the
+  founder asks for it, and only for the final version.
+- **Read only what the task needs.** Search before reading, read big files in
+  parts, never re-read a file already in the conversation, skip images unless the
+  picture matters.
+- **Right model for the job.** Mechanical steps (copying data, syncing, checking
+  links, formatting) go to a sub-agent on `haiku`; drafting on `sonnet`; keep the
+  strongest model for judgement and decisions.
+- **Swarms start small.** Panels and boards run their quick size first; say the
+  estimated cost before a full run.
+- **No new recurring task** (scheduled run, sync, watcher) without the founder's
+  OK and a cost-per-week estimate. Prefer on-demand runs.
+- **Short threads.** One task per thread; when a thread grows long (about 200k
+  tokens of context), write a one-page handoff and continue in a fresh thread.
+- **Edit, don't rebuild.** Change a file or page with small edits instead of
+  rewriting and republishing it whole.

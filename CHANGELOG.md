@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.7.0 (2026-11-27)
+
+Latest learnings from real use. `founder-board`: adoption verdicts ("should we adopt this tool, repo, method or vendor?": frame, ground in primary sources, verify, form a view before reading opinions, lite verdict; adapted from `ce-pov`, EveryInc/compound-engineering-plugin, MIT). `founder-brand`: writing without AI tone, with draft, edit and check modes, six tests per sentence and a list of patterns to remove (adapted from `ce-noslop`, same plugin). `founder-cio`: local AI apps (shadow IT) in the inventory and as a client advisory check. `founder-engineering` 1.1: work inside the development ecosystem's own system (read the project room first, hand over in its format, respect its gates). `founder-research`: at most 3 directions per run, and a design direction when research feeds a visual deliverable. `founder-chief-of-staff`: direct source link. New `INSTALL.md` (clean Mac or Windows to full setup). Includes 1.6.0 and the privacy pass on two examples.
+
+## 1.6.0 (2026-11-08)
+
+Token savings across the pack. Every skill gets a *Token budget* section (lite output first, read only what is needed, small models for mechanical steps, small swarms first, no recurring run without approval, short threads, small edits). Long skills trimmed: detail moved to `reference.md` in `founder-supply`, `founder-legal`, `founder-research` and `founder-human-development`. `founder-chief-of-staff` becomes the token steward (Mode 7 efficiency check, *Consumo* line in the weekly brief, `usage.md`, *Waste* in connect-the-dots). `founder-skill-audit` adds criterion 10, token efficiency (now out of 30). `founder-learning` and `founder-research` share one run every two weeks. README and getting-started prompt updated. Includes 1.4.0 and 1.5.0.
+
+## 1.5.0 (2026-11-03)
+
+New: `founder-human-development` (Human Development office: Socratic coaching for self-leadership and Conscious Business leadership, with Dale Carnegie and Tim Ferriss frameworks, privacy rules for the founder's profile and third parties, and ethical limits: not therapy, crisis escalation, no manipulation). New starter watchlist. README skill list and manifests updated.
+
 ## 1.4.0 (2026-11-02)
 
 New: `founder-engineering` (reviews and measures the code your development team builds: bugs, code security, tech debt, DORA, estimates) and `founder-cio` (internal systems: inventory and cost, access, cybersecurity basics, GDPR records, tool ROI). Updated: `founder-cto` (CTO office boundaries, no overlap), starter watchlists, README skill list.

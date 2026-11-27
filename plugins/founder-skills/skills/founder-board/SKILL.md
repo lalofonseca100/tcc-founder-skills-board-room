@@ -93,6 +93,30 @@ Then say the vote in one line and suggest the next step: `/founder-competitors`
 to see who is already there, or `/founder-consumer` to put it in front of 100
 simulated buyers.
 
+## Adoption verdicts (should we adopt this tool, repo, method or vendor?)
+
+When the question is not a business idea but "should we use X", skip the three
+lenses and give a grounded point of view. Method adapted from `ce-pov` in
+EveryInc/compound-engineering-plugin (MIT).
+
+1. **Frame.** Write the question in one line and its type: adopt / migrate /
+   compare / is-this-our-problem. Name where it would live (which project, repo
+   or skill) and what we already have that does the same job.
+2. **Ground.** Read the primary source (repo files, license, privacy page,
+   changelog, pricing page) and our own files (memory, directives, inventory).
+   Look first for an earlier decision on the same thing; check whether we
+   already use it. Keep confirmed facts apart from claims nobody checked.
+3. **Verify.** If the facts the verdict depends on are missing, say so and give
+   a "not yet: need X" result, never a confident one.
+4. **Point of view.** Form the position before reading others' opinions (videos,
+   posts, vendor pitches); then test it against them as a skeptic.
+5. **Deliver lite.** Verdict in one line (adopt / pilot / adapt the idea only /
+   reject), where it goes, security risks (permissions, hooks, scripts, data it
+   reads), token or money cost, what we take as ideas without installing, and
+   sources. Nothing gets installed without the founder's OK.
+
+Tool-level adoption entries also go to `founder/cio/adoptions.md`.
+
 ## Where the pack goes next
 
 ```

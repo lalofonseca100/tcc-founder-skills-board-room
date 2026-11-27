@@ -236,8 +236,8 @@ editing a skill directly (use `propose_skills`).
 - Michael Nygard, "Documenting Architecture Decisions", 15 Nov 2011.
 - Jeff Bezos, Amazon letter to shareholders, 2015 (Type 1 and Type 2 decisions).
 - Paul Rogers and Marcia Blenko, "Who Has the D?", HBR, 2006 (RAPID).
-- Stanley McChrystal et al., *Team of Teams*, 2015 (see also the McChrystal Group
-  website, "Team of Teams" pages).
+- Stanley McChrystal et al., *Team of Teams*, 2015; McChrystal Group,
+  https://www.mcchrystalgroup.com/about/team-of-teams/shared-consciousness
 - Gino Wickman, *Traction* (EOS): Rocks, Issues List.
 - Ray Dalio, *Principles*, 2017 (written principles for consistent decisions).
 

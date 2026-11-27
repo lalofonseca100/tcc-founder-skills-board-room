@@ -10,7 +10,7 @@ It works with a separate development ecosystem (its own project and skills, the
 "DevOps") that does the building. This skill reads, reviews, measures and
 advises; it does not build the product.
 
-v1.0. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
+v1.1. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
 technology and AI), `founder-cio` (the company's own systems, accounts, vendors
 and data), `founder-legal` (contract and law questions), `founder-cfo` (money).
 The founder's working-style skill, when installed, wins on tone and format.
@@ -38,6 +38,29 @@ If a finding belongs to another skill, write a handoff (below) and stop.
   CI, or run code from a repo outside a sandbox.
 - Client code is client data: never paste it into outside tools or a public
   repo; quote at most the lines needed in private reports.
+
+## Work inside the ecosystem's own system (always)
+
+The development ecosystem is where code gets built: its IDE and the founders'
+own coding-agent accounts, working on a **base repo** (the harness: skills,
+hooks, directives, CI, plus one "room" per project with progress, memory,
+decisions and plans) and **one code repo per project**. Every piece of advice
+must plug into that system, never run beside it:
+
+- **Read the room first.** Before advising on any code project, read that
+  project's progress file and only the decisions added since the last run.
+  Find rooms and code repos in the base repo's project registry.
+- **Hand over in their format.** Output is something the ecosystem can take as
+  is: a decision to log, a spec or acceptance criteria, a `board-room` issue, or
+  a ready-to-paste prompt for the founder to run in the IDE.
+- **Respect their gates.** Never write product code from the board, and never
+  propose a shortcut around the ecosystem's spec, plan, review or release gates.
+  Commands the system reserves for the owner stay the owner's.
+- **Do not load their harness into a board session.** Read their repos as
+  files; do not register them as a working root, since their hooks are built
+  for building, not advising.
+- **Aim at progress.** Each review ends with what unblocks the next milestone
+  (who does what, by when), not only a list of flaws.
 
 ## The channel with the development ecosystem
 

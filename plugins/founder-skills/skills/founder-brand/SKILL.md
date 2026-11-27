@@ -52,6 +52,42 @@ and nothing is registered until the user registers it.
 - **The first five touchpoints**: the sign or homepage, the packaging, the receipt
   or confirmation, the first social post, the reply to the first complaint.
 
+## Writing without AI tone (every piece of copy)
+
+Applies to taglines, the voice rewrite, posts, decks, one-pagers and client content. Adapted from `ce-noslop` in EveryInc/compound-engineering-plugin
+(MIT). Two goals at once: the reader gets it on the first read, and every fact,
+number, name, quote and source survives. Nothing is added that the source did not
+say.
+
+Modes: **draft** (write under the tests), **edit** (rewrite only the sentences that
+fail; a passing sentence stays word for word, so a second pass changes nothing),
+**check** (quote each line that fails, name the pattern, give the fix; no rewrite).
+
+The tests, for every sentence:
+
+1. **Fact, not feeling.** Says what the thing does, not how it feels.
+2. **Not portable.** If the sentence fits any other company unchanged, it says nothing.
+3. **Actor.** Name who does the verb when the source says who.
+4. **One idea.** If the reader must reread it, split it.
+5. **Density.** One device is a choice; three patterns in a passage is a finding.
+6. **Outcome first.** The first sentence carries what the reader needs.
+
+Patterns to remove (in any language): importance claims on ordinary facts ("marca un
+antes y un después", "a testament to"); trailing -ing / gerund clauses that explain
+significance ("..., reflejando su compromiso"); promotional adjectives ("vibrante",
+"robusto", "seamless"); vague sources ("los expertos coinciden"): name the source or
+cut; "no es X, es Y" when nobody said X; forced triads; synonym cycling (one term,
+repeated); filler and stacked hedges; intensifiers ("realmente", "verdaderamente",
+"genuinely") unless they change the claim; borrowed metaphors ("north star",
+"flywheel") for plain things; dramatic fragment rows ("Sin miedo. Sin límites.");
+colon reveals; em dashes as rhythm; bold that restates its line; decorative emoji;
+chatbot openers/closers ("Espero que te sirva"); summary-recap endings ("En
+conclusión"). End on the last concrete fact.
+
+Never touch quotes, titles of cited works, legal wording or terms the client
+fixed. Never say whether a text was written by AI. The client's or founder's own
+style rules win over this list.
+
 ## Rules
 
 - Never copy a competitor's name, logo, colours or tagline.

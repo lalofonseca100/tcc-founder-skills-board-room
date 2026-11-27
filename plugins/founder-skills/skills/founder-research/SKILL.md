@@ -184,7 +184,8 @@ pause. Keep at most seven active directions.
 ## Keeping current (ever-learning)
 
 The R&D run shares one scheduled run with `founder-learning`, every two weeks
-(1st and 15th of the month); its digest feeds the next Chief of Staff brief. The tools it depends on follow
+(1st and 15th of the month); its digest feeds the next Chief of Staff brief.
+Research at most the 3 most important active directions per run. The tools it depends on follow
 `founder-learning`: watchlist `founder/learning/watchlists/founder-research.md`,
 cadence weekly (yt-dlp releases, YouTube access from cloud servers, arXiv,
 OpenAlex and Semantic Scholar APIs, the grading methods).
@@ -200,6 +201,7 @@ OpenAlex and Semantic Scholar APIs, the grading methods).
 - Private by default: cards, digests and the agenda stay in the project. No
   personal details about the founder or clients in search queries, external tools or
   anything that leaves the project.
+- When the research feeds a visual deliverable (a deck, a page, a brand), end with a design direction the builder can apply: three to five concrete rules (type, colour, imagery, layout) and what to avoid. Cover both the discipline of the best practitioners and the visual culture of the subject itself.
 - Respect copyright and terms: no piracy, no paywall or bot bypass, short quotes only.
 - Plain Spanish in messages to the founder, English in the files.
 

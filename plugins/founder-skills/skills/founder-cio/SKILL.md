@@ -73,6 +73,7 @@ Digital Trust Center basics (digitaltrustcenter.nl).
 | Backups | 3-2-1 rule; one tested restore per quarter for the key data | date of last restore test |
 | Vendors | DPA signed for each tool with personal data; EU data location where possible | inventory |
 | AI and connectors | which connectors and AI tools can read company or client data; scopes minimal; client data rules followed | inventory, connector list |
+| Local AI apps (Shadow IT) | every AI-generated app installed on a device (e.g. Claude Artifacts installed as desktop apps, local agent tools) is listed; default or app-level permissions only; "full computer access" only after the code that touches files was reviewed; no client data in an unlisted app | inventory rows, founder answers |
 | Incidents | written steps for a breach; personal-data breaches reported to the Autoriteit Persoonsgegevens within 72 h when required (GDPR art. 33) | incidents.md |
 
 Score each control: in place / partial / missing / unknown. Report the top
@@ -91,6 +92,19 @@ For every tool the company adds, keeps or drops, one entry in `adoptions.md`:
   there is a written reason.
 - **Risk**: data it touches, lock-in, exit path (can we export?).
 - **Verdict**: adopt / pilot / reject / retire, with a review date.
+
+**Local AI apps and AI-built tools.** An app that an AI wrote and installed is a
+tool like any other: it gets an inventory row and an `adoptions.md` entry. It
+is fine for single-user utilities and client demos; it is not a system of
+record (no shared database, roles, audit log or backups), so production client
+systems stay on the company's own stack. Note the lock-in: runtime, sharing and
+updates depend on one AI vendor.
+
+**Client advisory.** The same Local AI apps check is offered to clients in
+data-governance assessments: which local AI apps staff install, which
+permission level they grant, and what the company policy says. Enterprise AI
+plans may switch this feature off by default; check the vendor's current admin
+docs before quoting it. Legal reading of the policy goes to `founder-legal`.
 
 Reviewing the inventory twice a year for unused seats and duplicates is the
 cheapest saving most small companies have (the SaaS management practice; name

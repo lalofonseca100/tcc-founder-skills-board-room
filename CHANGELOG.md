@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0 (2026-12-13)
+
+`founder-human-development` 1.1: new Rick Rubin lens (creative practice and inner nature, from *The Creative Act*, 2023, and his interviews). It builds on the Zen/Taoism lens and replaces nothing. Five coaching questions for creative blocks, perfectionism and approval-seeking; practices with evidence labels (incubation pause, walk to generate and sit to choose, meditation, nature); a two-phase exercise (create as if no audience, then evaluate with customer data in a separate session, never for price or offer decisions); limits (intuition versus anxiety, unverified influences not cited). Mode 1 coaching points to the lens. All sources in `reference.md`.
+
 ## 1.7.0 (2026-11-27)
 
 Latest learnings from real use. `founder-board`: adoption verdicts ("should we adopt this tool, repo, method or vendor?": frame, ground in primary sources, verify, form a view before reading opinions, lite verdict; adapted from `ce-pov`, EveryInc/compound-engineering-plugin, MIT). `founder-brand`: writing without AI tone, with draft, edit and check modes, six tests per sentence and a list of patterns to remove (adapted from `ce-noslop`, same plugin). `founder-cio`: local AI apps (shadow IT) in the inventory and as a client advisory check. `founder-engineering` 1.1: work inside the development ecosystem's own system (read the project room first, hand over in its format, respect its gates). `founder-research`: at most 3 directions per run, and a design direction when research feeds a visual deliverable. `founder-chief-of-staff`: direct source link. New `INSTALL.md` (clean Mac or Windows to full setup). Includes 1.6.0 and the privacy pass on two examples.

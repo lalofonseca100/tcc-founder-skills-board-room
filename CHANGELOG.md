@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.9.0 (2026-12-19)
+
+Research findings approved into the skills, plus a kickoff for any kind of business.
+- `founder-cto`: prices and model lists are read by hand on the vendor page before any quote; coding agents are judged by task type and human fixes per change, not merge rate, and start on low-risk work.
+- `founder-engineering` 1.2: OWASP Top 10 for LLM and for Agentic Applications in reviews of AI and agent code; secret scan on every commit for repos agents touch; MCP and agent config files never in the repo; leaked keys are rotated. Watchlist updated.
+- `founder-pricing`: service businesses (agencies: retainers or productized packages first; artist and DJ deals: 15-20% management and about 10% booking as practitioner benchmarks, with a near-zero low case).
+- `founder-sales`: festival and event targets tagged by age, size and owner group; new and mid-size first; full landed cost in the first proposal.
+- `founder-research`: Internal knowledge mode (read the organisation's own SharePoint, OneDrive or Drive documents into an inventory, cards, routing and an operating map). `founder-cio`: *Connecting a document store* check before any skill reads company files.
+- `GETTING-STARTED.md`: the kickoff now asks about the real business first (operations, visibility, negotiations, existing business lines, money, legal, tech, growth) and routes to the right skills, instead of one fixed sales-first order. `INSTALL.md`: optional Microsoft 365 connector.
+- All skill frontmatter is now strict YAML (quoted descriptions).
+
 ## 1.8.0 (2026-12-13)
 
 `founder-human-development` 1.1: new Rick Rubin lens (creative practice and inner nature, from *The Creative Act*, 2023, and his interviews). It builds on the Zen/Taoism lens and replaces nothing. Five coaching questions for creative blocks, perfectionism and approval-seeking; practices with evidence labels (incubation pause, walk to generate and sit to choose, meditation, nature); a two-phase exercise (create as if no audience, then evaluate with customer data in a separate session, never for price or offer decisions); limits (intuition versus anxiety, unverified influences not cited). Mode 1 coaching points to the lens. All sources in `reference.md`.

@@ -1,6 +1,6 @@
 ---
-name: founder-skill-audit
-description: Audits the founder skills (or any skill set) for validity and strength, scores each one, finds missing skills for the company's projects and drafts what to add. Use for 'audit our skills' or 'what skills are we missing'.
+name: "founder-skill-audit"
+description: "Audits the founder skills (or any skill set) for validity and strength, scores each one, finds missing skills for the company's projects and drafts what to add. Use for 'audit our skills' or 'what skills are we missing'."
 ---
 
 # founder-skill-audit

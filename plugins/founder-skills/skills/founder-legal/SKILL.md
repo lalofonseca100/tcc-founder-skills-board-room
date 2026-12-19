@@ -1,5 +1,5 @@
 ---
-name: founder-legal
+name: "founder-legal"
 description: "Your contracts lawyer's first desk: reads, drafts, edits and benchmarks contracts under international (CISG, New York and Hague conventions), EU, Dutch, Spanish, Mexican and US (Texas first) law, scores each clause for risk, proposes win-win terms and says when a licensed lawyer must review. Use for 'review this contract', 'draft an agreement', 'is this clause fair', 'NDA', 'terms and conditions', 'contrato', 'convenio', 'overeenkomst'."
 ---
 

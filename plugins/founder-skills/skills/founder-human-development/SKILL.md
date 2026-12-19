@@ -1,6 +1,6 @@
 ---
-name: founder-human-development
-description: Human Development office: direct Socratic coach for the founder's growth and Conscious Business leadership (Carnegie, Ferriss, NVC, Rick Rubin). Coaching, not therapy. Use for 'coach me', 'read this message', 'prep my meeting', 'growth review'.
+name: "founder-human-development"
+description: "Human Development office: direct Socratic coach for the founder's growth and Conscious Business leadership (Carnegie, Ferriss, NVC, Rick Rubin). Coaching, not therapy. Use for 'coach me', 'read this message', 'prep my meeting', 'growth review'."
 ---
 
 # founder-human-development

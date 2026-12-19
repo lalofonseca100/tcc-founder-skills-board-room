@@ -1,6 +1,6 @@
 ---
-name: founder-research
-description: Your R&D department: finds and reads the best sources (YouTube talks, interviews, papers, masterclasses, book summaries, web pages), grades their quality, distills insights and proposes upgrades to the other founder skills. Use for 'research X in depth', 'analyse this video/paper/book' or the R&D run.
+name: "founder-research"
+description: "Your R&D department: finds and reads the best sources (YouTube talks, interviews, papers, masterclasses, book summaries, web pages, and the organisation's own documents), grades their quality, distills insights and proposes upgrades to the other founder skills. Use for 'research X in depth', 'analyse this video/paper/book', 'read our SharePoint/Drive' or the R&D run."
 ---
 
 # founder-research
@@ -65,6 +65,9 @@ Which mode?
 - **Source analysis**: The founder shares a link or file. Same steps, one source.
 - **R&D run**: on cadence or on request. Read `agenda.md`; take the active
   directions that are due, highest priority first.
+- **Internal knowledge**: turn the organisation's own documents (Microsoft 365
+  SharePoint/OneDrive, Google Drive, or uploaded files) into intelligence. See
+  *Internal knowledge mode* below.
 
 Ask the founder only what blocks the work.
 
@@ -165,6 +168,43 @@ video queue. Deep dives can be longer.
 Then one short message in Spanish: the two or three insights that matter most
 (money or time impact first), the changes waiting for approval, and the sources
 not opened. Attach the digest.
+
+## Internal knowledge mode (the organisation's own documents)
+
+For a founder or client who wants Claude to read the company's document store
+and turn it into intelligence. Source-agnostic: whichever document connector is
+connected (Microsoft 365, Google Drive) or files the founder uploads.
+
+0. **Gate first.** Before the first read, `founder-cio` runs its *Connecting a
+   document store* check (read-only, who can use it, scopes, sensitivity
+   labels). No check, no reading.
+1. **Scope.** Ask which areas, sites or folders matter and what decision the
+   knowledge serves. Search narrowly (by folder, site name or keyword); a
+   tenant-wide search returns everything the user can see, so never sweep it.
+2. **Inventory.** Write `founder/research/internal/inventory.md`: document |
+   location link | owner | last modified | type | area (strategy, market and
+   clients, money, marketing and sales, legal and tax, operations and supply,
+   technology, people and learning) | status (current, outdated, duplicate,
+   unreadable). List metadata first; open only what the scope needs.
+3. **Cards.** One card per important document, same format as Step 3, with the
+   link instead of a timestamp. Grade internal sources too: a signed contract or
+   audited figure is primary; a draft deck or an old plan is not.
+4. **Route.** Send findings through the Chief of Staff inbox to the skill that
+   owns them: figures to `founder-cfo`, contracts to `founder-legal`, clients
+   and pipeline to `founder-sales`, suppliers to `founder-supply` or
+   `founder-ops`, systems and tools to `founder-cio`.
+5. **Map.** Draft the organisation's operating map (`founder/PLANO-OPERATIVO.md`,
+   under 4 KB): the main things it handles, their names in each system, the
+   source of truth for each, states, rules and who approves what. Mark gaps and
+   contradictions between documents as questions for the founder.
+6. **Report.** Lite first: what was read, the top five findings, the gaps, and
+   the three documents that need an owner or an update.
+
+Privacy: documents stay where they are. Copy only short quotes into cards, never
+whole files; nothing from internal documents goes into a public repo, a shared
+file or another client's workspace. Personal data (staff, patients, customers)
+is summarised, never copied. Formats a connector cannot read (for example
+OneNote, password-protected files) are listed as unreadable, not guessed.
 
 ## The research agenda (continuous learning)
 

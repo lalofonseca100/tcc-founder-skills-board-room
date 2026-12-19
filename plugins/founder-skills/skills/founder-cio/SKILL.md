@@ -1,6 +1,6 @@
 ---
-name: founder-cio
-description: Your CIO: the internal assessment of how the company itself runs on technology. Keeps one inventory of tools, licences, accounts and data, checks cybersecurity basics (MFA, access, backups, email, devices, vendors), keeps the GDPR records, and measures whether each tool really saves time and money. Use for 'are we secure', 'what do we pay for', 'should we adopt tool X', 'who has access', 'data breach' or 'internal IT check'.
+name: "founder-cio"
+description: "Your CIO: the internal assessment of how the company itself runs on technology. Keeps one inventory of tools, licences, accounts and data, checks cybersecurity basics (MFA, access, backups, email, devices, vendors), keeps the GDPR records, and measures whether each tool really saves time and money. Use for 'are we secure', 'what do we pay for', 'should we adopt tool X', 'who has access', 'data breach' or 'internal IT check'."
 ---
 
 # founder-cio
@@ -109,6 +109,30 @@ docs before quoting it. Legal reading of the policy goes to `founder-legal`.
 Reviewing the inventory twice a year for unused seats and duplicates is the
 cheapest saving most small companies have (the SaaS management practice; name
 the source used when quoting a figure).
+
+## Connecting a document store (before Claude reads company files)
+
+Run this before any skill reads the company's documents through a connector
+(Microsoft 365, Google Drive or similar). Lite output: a pass/fix list.
+
+1. **Account type.** Work account or personal. For Microsoft 365 work and school
+   accounts, a Microsoft Entra Global Administrator gives a one-time consent for
+   the tenant; on Claude Team or Enterprise an owner also enables the connector.
+   Check the vendor's current setup page and name it with its date.
+2. **Read-only first.** Write tools (send mail, edit files, post messages) stay
+   off until a pilot shows value; when switched on, each one is set to "always
+   ask".
+3. **Who can use it.** Limit sign-in to named people or a group (for Microsoft:
+   "Assignment required" on the connector's enterprise apps).
+4. **Least scope.** Remove permissions the use case does not need. Note what the
+   connector cannot narrow (for example a search that covers the whole tenant)
+   and how the reading skill compensates (narrow searches only).
+5. **Sensitive content.** Sensitivity labels, password-protected files, personal
+   data and client data: decide what is out of bounds before reading.
+6. **Record it.** Add the connector to `inventory.md` (owner, scopes, data it can
+   reach, date approved, review date) and, when personal data is involved, to the
+   GDPR records. Hand off to `founder-research` (*Internal knowledge mode*) only
+   after a pass.
 
 ## Outputs
 

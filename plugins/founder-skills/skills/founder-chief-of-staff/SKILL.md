@@ -1,6 +1,6 @@
 ---
-name: founder-chief-of-staff
-description: Your strategic Chief of Staff: the eagle view that connects every founder skill and project, routes findings between skills, keeps the decision log, the idea parking lot and open commitments, spots contradictions and cross-project opportunities, and writes the one weekly brief. Use for 'what is going on', 'connect the dots', 'log this decision', 'park this idea', 'who should handle this', 'weekly brief' or 'war room'.
+name: "founder-chief-of-staff"
+description: "Your strategic Chief of Staff: the eagle view that connects every founder skill and project, routes findings between skills, keeps the decision log, the idea parking lot and open commitments, spots contradictions and cross-project opportunities, and writes the one weekly brief. Use for 'what is going on', 'connect the dots', 'log this decision', 'park this idea', 'who should handle this', 'weekly brief' or 'war room'."
 ---
 
 # founder-chief-of-staff

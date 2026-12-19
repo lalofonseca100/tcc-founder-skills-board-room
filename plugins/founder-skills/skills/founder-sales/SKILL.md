@@ -64,6 +64,14 @@ calendars, TenderNed and TED (public tenders), municipal sites, KvK, industry
 associations, event agencies' client pages, LinkedIn company pages (read only).
 Add each one to the CRM as `lead` with its `source`. Do not buy contact data.
 
+For festivals and events, tag each account by **age** (new: first 3 editions,
+or established) and **size** (small, mid, large) in its notes, and by **owner
+group** when a big promoter owns it (big groups buy centrally). Start outreach
+with new and mid-size independents: new festivals find booking artists hardest
+(31%) and production costs are the top problem for most (IQ + YOUROPE European
+Festival Report 2025, secondary summary). Show the full landed cost (fee,
+transport, insurance, commission) in the first proposal.
+
 ## Step 3: the account file
 
 For each account worth contacting, write `founder/sales/accounts/<slug>.md` in

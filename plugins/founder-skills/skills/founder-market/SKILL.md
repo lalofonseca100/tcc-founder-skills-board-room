@@ -1,6 +1,6 @@
 ---
-name: founder-market
-description: Your market analyst: sizes the market bottom-up and top-down from public sources (total, reachable, winnable in 3 years), with trends, ups and downs, and which country or segment to start in. Use for 'how big is the market' or 'market research'.
+name: "founder-market"
+description: "Your market analyst: sizes the market bottom-up and top-down from public sources (total, reachable, winnable in 3 years), with trends, ups and downs, and which country or segment to start in. Use for 'how big is the market' or 'market research'."
 ---
 
 # founder-market

@@ -1,6 +1,6 @@
 ---
-name: founder-engineering
-description: Your Director of Engineering (CTO office): reads, reviews and assesses the code your development ecosystem builds for clients, finds bugs, security flaws and tech debt with file and line, measures delivery health, and turns it into cost, risk and scope for the other skills. Use for 'review this repo/PR', 'what is the state of the dev projects', 'is this code safe', 'estimate this build' or 'what does DevOps need from us'.
+name: "founder-engineering"
+description: "Your Director of Engineering (CTO office): reads, reviews and assesses the code your development ecosystem builds for clients, finds bugs, security flaws and tech debt with file and line, measures delivery health, and turns it into cost, risk and scope for the other skills. Use for 'review this repo/PR', 'what is the state of the dev projects', 'is this code safe', 'estimate this build' or 'what does DevOps need from us'."
 ---
 
 # founder-engineering
@@ -10,7 +10,7 @@ It works with a separate development ecosystem (its own project and skills, the
 "DevOps") that does the building. This skill reads, reviews, measures and
 advises; it does not build the product.
 
-v1.1. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
+v1.2. Part of the CTO office. Never repeats: `founder-cto` (researches and picks
 technology and AI), `founder-cio` (the company's own systems, accounts, vendors
 and data), `founder-legal` (contract and law questions), `founder-cfo` (money).
 The founder's working-style skill, when installed, wins on tone and format.
@@ -101,6 +101,12 @@ The two projects stay separate and meet on GitHub:
 Clone read-only into the scratch area, never into project files.
 
 - Secrets: `gitleaks detect` or a grep for keys, tokens and `.env` files in history.
+  Repos worked with coding agents need this most: agent co-written commits leak
+  secrets about twice as often as average (GitGuardian, State of Secrets Sprawl
+  2026). Recommend a secret scan on every commit (pre-commit hook plus CI) for
+  every repo agents touch. MCP and agent config files (`.mcp.json`, settings with
+  tokens) never go in the repo: flag any as High. A leaked key is fixed only by
+  rotating it; deleting it from the code or the history is not enough.
 - Dependencies: `osv-scanner`, `npm audit`, `pip-audit`, `cargo audit`, or the
   repo's Dependabot alerts via GitHub.
 - Static analysis: `semgrep --config auto`, the repo's own linters and type
@@ -118,7 +124,11 @@ Clone read-only into the scratch area, never into project files.
 - **Review code** with Google's *Engineering Practices* code review guide
   (design, functionality, complexity, tests, naming, comments) and, for
   security, OWASP Top 10 (2021, check for a newer edition), OWASP ASVS 4.0 for
-  depth, and the CWE Top 25. Each finding: ID, severity, file:line, evidence,
+  depth, and the CWE Top 25. For code that calls a model or runs agents, add
+  the OWASP Top 10 for LLM Applications and the OWASP Top 10 for Agentic
+  Applications (prompt injection, excessive agency, tool misuse, leaked system
+  prompts, unsafe output handling; check for the newest edition). Each finding:
+  ID, severity, file:line, evidence,
   why it matters to the business, fix, effort in hours (low-high).
 - **Severity**: Critical (data leak, money loss, takeover, exploitable now),
   High (likely to cause an incident or client-visible failure), Medium (should

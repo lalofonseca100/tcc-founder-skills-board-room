@@ -28,7 +28,7 @@ screen while you type a password; that's normal.
 | LibreOffice | Converting Word/PowerPoint to PDF and checking how they look. |
 | Founder skills (this repo) | The 24 founder skills. |
 | Document skills (Anthropic) | Making Word, Excel, PowerPoint and PDF files. |
-| Connectors: Todoist, Google Drive, Google Calendar | Tasks, files and calendar inside Claude. |
+| Connectors: Todoist, Google Drive, Google Calendar, Microsoft 365 (optional) | Tasks, files and calendar inside Claude. |
 
 ---
 
@@ -166,7 +166,7 @@ For anything missing, tell me the exact command to fix it; don't ask me for pass
 
 ---
 
-## Part D. Connect your apps (Todoist, Google Drive, Google Calendar)
+## Part D. Connect your apps (Todoist, Google Drive, Google Calendar, Microsoft 365)
 
 Connections are made once in your Claude account and then work in the desktop
 app and in Claude Code.
@@ -175,6 +175,13 @@ app and in Claude Code.
 2. Click **Browse connectors** (or **Add**), and connect **Todoist**,
    **Google Drive** and **Google Calendar**. Each one opens a sign-in page;
    accept.
+   If your company works in Microsoft, also connect **Microsoft 365**
+   (SharePoint, OneDrive, Outlook, Teams). With a work or school account, a
+   Microsoft Entra Global Administrator must approve it once for the company,
+   and on Claude Team or Enterprise an owner must enable it first. Start
+   read-only; ask Claude to run founder-cio's *Connecting a document store*
+   check before it reads company files. Setup guide:
+   https://support.claude.com/en/articles/12542951
 3. Back in Claude Code, type `/mcp` to see them listed as connected. If they
    don't show, restart Claude Code.
 

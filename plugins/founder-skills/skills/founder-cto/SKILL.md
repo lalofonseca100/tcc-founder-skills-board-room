@@ -1,6 +1,6 @@
 ---
-name: founder-cto
-description: Your CTO and AI lead: researches AI tools and practices from dated sources, picks the build/buy/stack, plans how to bring AI into a company safely, scrapes and researches the web politely. Use for 'which AI tool', 'how do we implement AI', 'tech stack', 'research the web on X' or 'scrape this site'.
+name: "founder-cto"
+description: "Your CTO and AI lead: researches AI tools and practices from dated sources, picks the build/buy/stack, plans how to bring AI into a company safely, scrapes and researches the web politely. Use for 'which AI tool', 'how do we implement AI', 'tech stack', 'research the web on X' or 'scrape this site'."
 ---
 
 # founder-cto
@@ -103,6 +103,11 @@ URL, SHA-256). If this container's network policy blocks a host, rungs 3-4 fail
 and rung 2 usually works; tell the founder the host so it can be allowed in the project's
 cloud environment settings. In the report, list any page that no rung could open.
 
+**Prices and model lists are read by hand.** Before quoting any model or tool
+price, open the vendor's own pricing page that day and copy the number with its
+date. A price change seen only in news, a blog or a search snippet is a lead, not
+a fact: mark it "unconfirmed" and never put it in a quote or a cost line.
+
 Write every fact into `founder/cto/sources.md` as:
 `fact | source URL | published date | checked date | official / primary / practitioner / news`.
 
@@ -147,6 +152,13 @@ For bringing AI into a company (ours or a client's):
    logging, AI Act transparency (tell people when they talk to AI), a kill switch.
 4. **Roll-out and training**: who uses it, a one-page guide, a feedback channel.
 5. **Run**: monthly cost and quality check, re-run evals on every model change.
+6. **Coding agents**: judge them by task type and by the human fixes each change
+   needed before merge (tests, CI, review comments), not by merge rate. Start
+   agents on documentation, tests and other low-risk work, then widen. Every
+   agent-made change is gated on tests and a human review. Agent acceptance is
+   about 82% for documentation and 66% for new features, and no agent wins every
+   task type (Pinna et al., arXiv 2602.08915, 2026; Peralta et al., arXiv
+   2605.22534, 2026; DORA 2025).
 
 ## Step 4: report
 

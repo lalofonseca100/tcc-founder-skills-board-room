@@ -91,6 +91,20 @@ Write `founder/pricing.md`:
    them (two landing pages, a pre-sale at each, A/B on the menu board).
 5. The panel's verbatim price objections (top three), so marketing can answer them.
 
+## Service businesses (agencies, managers, bookers)
+
+- **Agencies**: prefer retainers or productized, fixed-scope packages on a clear
+  niche. Treat value-based pricing as a test on one deal, not the default: its
+  use fell from 31% to 18% of agencies in a year, and specialist agencies earn
+  more project margin than generalists, 37% vs 27% (Promethean Research, State of
+  Digital Services 2026, summaries only, grade C3).
+- **Artist and DJ deals**: benchmark management at 15-20% of artist income and
+  booking at about 10% of the fee. These are practitioner norms, not measured
+  data (EMMA/MMF managers report 2026; MMF 2019): say so in the output. Plan
+  artist income with a low case near zero: 26% of musicians earned nothing from
+  music and only 8% earned over EUR 30,000 (Oxford Internet Institute /
+  PlatforMuse 2026, N=1,198).
+
 ## Rules
 
 - Price answers from simulated buyers pick what to test. They are not proof.

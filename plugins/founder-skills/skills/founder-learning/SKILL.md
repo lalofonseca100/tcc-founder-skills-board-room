@@ -1,6 +1,6 @@
 ---
-name: founder-learning
-description: Keeps every founder skill current: re-reads each skill's watchlist when it is due, logs what changed in the world with dated sources, and drafts skill updates for the founder to approve. Use for 'refresh the skills', 'what changed', the weekly learning run, or when a source looks out of date.
+name: "founder-learning"
+description: "Keeps every founder skill current: re-reads each skill's watchlist when it is due, logs what changed in the world with dated sources, and drafts skill updates for the founder to approve. Use for 'refresh the skills', 'what changed', the weekly learning run, or when a source looks out of date."
 ---
 
 # founder-learning

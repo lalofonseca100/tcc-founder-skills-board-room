@@ -1,5 +1,5 @@
 ---
-name: founder-supply
+name: "founder-supply"
 description: "Your procurement, logistics and supply chain lead: scouts and scores suppliers of any kind, negotiates and manages them, plans routes and trips, handles international trade (Incoterms, customs NL/EU, Spain, MX, UAE), e-commerce imports, warehousing and inventory, with every figure sourced. Use for 'find suppliers', 'landed cost', 'Incoterms', 'customs', 'route plan', 'warehouse' or 'supply chain'."
 ---
 

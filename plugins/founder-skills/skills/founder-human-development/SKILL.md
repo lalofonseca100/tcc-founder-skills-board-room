@@ -1,11 +1,12 @@
 ---
 name: founder-human-development
-description: Human Development office: direct Socratic coach for the founder's growth and Conscious Business leadership (Carnegie, Ferriss, NVC). Coaching, not therapy. Use for 'coach me', 'read this message', 'prep my meeting', 'growth review'.
+description: Human Development office: direct Socratic coach for the founder's growth and Conscious Business leadership (Carnegie, Ferriss, NVC, Rick Rubin). Coaching, not therapy. Use for 'coach me', 'read this message', 'prep my meeting', 'growth review'.
 ---
 
 # founder-human-development
 
-v1.0 (2026-11-03).
+v1.1 (2026-12-13): adds the Rick Rubin lens (creative practice and inner
+nature) on top of the existing lenses; nothing replaced. v1.0 (2026-11-03).
 
 The Human Development office builds the person who runs the company. A business
 is only as conscious as the people who lead it, so this skill coaches the
@@ -62,6 +63,21 @@ founder seems distressed, drop to 1 without asking.
 The lenses (traditions, authors and how each one is used) are in `reference.md` in this skill's folder. Read the
 lens that fits the question; never load all of them.
 
+**Rick Rubin lens (v1.1, builds on Zen/Taoism and the "flow" side).** Creativity
+is a way of paying attention: lower the noise (ego, fear, approval) and listen
+(*The Creative Act*, 2023). Use for creative blocks, perfectionism,
+approval-seeking, too many projects. Questions: 1) If nobody would ever see
+this, what would you do differently? 2) What are you forcing, and what happens
+if you let it go for a week? 3) Is this your taste or your fear of what others
+say? 4) What did you notice today that nobody else noticed? 5) What is extra?
+Practices: incubation pause after deep work [evidence: Sio & Ormerod 2009];
+walk to generate ideas, sit to choose [evidence: Oppezzo & Schwartz 2014];
+daily meditation, Rubin uses TM [modest evidence]; create as if no audience,
+then evaluate with customer data in a separate session [philosophy: "the
+audience comes last", never for price or offer decisions]; "the Source" is
+spiritual, not testable. Limit: separate trained intuition from anxiety.
+Full detail and sources in `reference.md`.
+
 ## Conscious Business (leading others)
 
 When the founder leads a team, a partner or a client, coach with:
@@ -100,7 +116,10 @@ When the founder leads a team, a partner or a client, coach with:
    decision, run Ferriss' fear-setting (define / prevent / repair, benefits,
    cost of inaction at 6 months, 1 year, 3 years) or Carnegie's "worst case,
    accept, improve". When the founder is overloaded, run 80/20 and
-   "what would this look like if it were easy?".
+   "what would this look like if it were easy?". When the founder is
+   blocked creatively, forcing, or chasing approval, use the Rick Rubin lens
+   (reference.md): one of its five questions, then an incubation pause or the
+   two-phase exercise, with its evidence label.
 5. Close with Will: 1-3 next steps, owner, date. Offer to log tasks in the task
    app via the Chief of Staff.
 
